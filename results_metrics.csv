@@ -1,0 +1,73 @@
+Query,BaselinePrecision,BaselineAP,EnhancedPrecision,EnhancedAP
+"What is Natural Language Processing",1.0000,1.0000,1.0000,0.8667
+Overall MAP,1.0000,0.8667
+"What is the meaning of Natural Language Processing",1.0000,0.8000,1.0000,0.7000
+Overall MAP,0.9000,0.7833
+"What is traffic analysis",0.7500,0.4676,0.4000,0.5500
+Overall MAP,0.7559,0.7056
+"What are passive attacks",1.0000,0.8333,1.0000,0.7333
+Overall MAP,0.7752,0.7125
+"What is session replay",1.0000,0.3611,0.2000,0.4889
+Overall MAP,0.6924,0.6678
+"What are active attacks",1.0000,0.8333,1.0000,0.7333
+Overall MAP,0.7159,0.6787
+"What is bot",0.5000,0.7500,0.4000,0.7083
+Overall MAP,0.7208,0.6829
+"What is worm",0.7500,0.4028,0.6000,0.9167
+Overall MAP,0.6810,0.7122
+"What is trojan horse",1.0000,0.5625,1.0000,0.9444
+Overall MAP,0.6678,0.7380
+"What is brute force",1.0000,0.8500,0.6000,0.9167
+Overall MAP,0.6861,0.7558
+"What are web applications",1.0000,0.5000,1.0000,0.9722
+Overall MAP,0.6691,0.7755
+"What is dns spoofing",0.2000,0.5833,0.4000,0.4806
+Overall MAP,0.6620,0.7509
+"What is integrity",0.6667,0.3333,0.4000,1.0000
+Overall MAP,0.6367,0.7701
+"test query",1.0000,1.0000,1.0000,1.0000
+Overall MAP,1.0000,1.0000
+"Query expansion reformulates",1.0000,0.3275,0.2000,0.4083
+Overall MAP,0.3275,0.4083
+"What is web application",1.0000,0.8889,0.8000,0.8889
+Overall MAP,0.6082,0.6486
+"test query",1.0000,1.0000,1.0000,1.0000
+Overall MAP,1.0000,1.0000
+"What is Web application",1.0000,0.8889,0.8000,0.8889
+Overall MAP,0.8889,0.8889
+"What is Software Engineering",1.0000,0.3333,0.8000,0.8611
+Overall MAP,0.3333,0.8611
+"What is query expansion",1.0000,0.4409,1.0000,1.0000
+Overall MAP,0.3871,0.9306
+"What is pentesting",0.0000,0.0000,0.0000,0.0000
+Overall MAP,0.0000,0.0000
+"What is software engineering",1.0000,0.4444,0.8000,0.8611
+Overall MAP,0.2222,0.4306
+"What is web applications",1.0000,0.5000,1.0000,0.9722
+Overall MAP,0.3148,0.6111
+"What is software engineering",1.0000,0.4444,0.8000,0.8611
+Overall MAP,0.4444,0.8611
+"What is web application",1.0000,0.8889,0.8000,0.8889
+Overall MAP,0.6667,0.8750
+"What is NLP",0.0000,0.0000,0.0000,0.0000
+Overall MAP,0.4444,0.5833
+"What is Natural Language Processing",1.0000,1.0000,1.0000,0.8667
+Overall MAP,0.5833,0.6542
+"What is the meaning of Natural Language Processing",1.0000,0.8000,1.0000,0.7000
+Overall MAP,0.6267,0.6633
+"What is cybersecurity",1.0000,0.7500,0.0000,0.0000
+Overall MAP,0.6472,0.5528
+"World model contains what",0.5000,0.2500,0.2000,0.3750
+Overall MAP,0.5905,0.5274
+"What is web application",1.0000,0.8889,0.8000,0.8667
+Overall MAP,0.8889,0.8667
+"what is web applica",1.0000,0.2500,0.4000,0.6000
+Overall MAP,0.2500,0.6000
+"What is Web Development?",1.0000,0.2500,0.0000,0.4444
+Overall MAP,0.2500,0.4444
+"What is Software Engineering",1.0000,0.4444,0.8000,0.8611
+Overall MAP,0.3472,0.6528
+"What is Redix",0.0000,0.0000,0.0000,0.0000
+Overall MAP,0.0000,0.0000
+"Who is Redix Company?",0.0000,0.0000,0.0000,0.1458
+Overall MAP,0.0000,0.0729

@@ -1,0 +1,82 @@
+/* ---------- General Layout ---------- */
+.root {
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-background-image: url("/images/home.png");
+    -fx-background-size: cover;
+    -fx-background-position: center center;
+    -fx-background-repeat: no-repeat;
+}
+
+
+/* ---------- Title & Header ---------- */
+.app-title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+}
+
+.user-label {
+    -fx-font-size: 13px;
+    -fx-text-fill: #555;
+}
+
+.logout-button {
+    -fx-background-color: #e74c3c;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5;
+    -fx-padding: 6 12;
+    -fx-cursor: hand;
+}
+.logout-button:hover {
+    -fx-background-color: #c0392b;
+}
+
+/* ---------- Query Input ---------- */
+.text-area {
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+    -fx-border-color: #ccd1d9;
+    -fx-border-width: 1;
+    -fx-padding: 6;
+}
+.text-area:focused {
+    -fx-border-color: #2980b9;
+    -fx-border-width: 2;
+}
+
+/* ---------- Submit Button ---------- */
+.submit-button {
+    -fx-background-color: #3498db;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-padding: 8 18;
+    -fx-cursor: hand;
+}
+.submit-button:hover {
+    -fx-background-color: #2980b9;
+}
+
+/* ---------- Results Panel ---------- */
+.result-box {
+    -fx-padding: 10;
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 8;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 6, 0.2, 0, 2);
+}
+
+.result-text {
+    -fx-background-color: #fcfcfc;
+    -fx-border-color: #dfe4ea;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 8;
+}
+
+/* ---------- Status Bar ---------- */
+.status-label {
+    -fx-font-size: 12px;
+    -fx-text-fill: #555;
+}
