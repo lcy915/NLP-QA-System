@@ -1,29 +1,75 @@
-### IntelliJ IDEA ###
+############################
+# Java / Maven
+############################
+target/
+*.jar
+*.war
+*.ear
+
+############################
+# NLP / ML Large Files
+############################
+# Word2Vec / GloVe / Models
+models/
+**/models/
+*.bin
+*.vec
+*.model
+*.txt
+
+############################
+# Lucene (generated index)
+############################
+LuceneIndex/
+index/
+**/LuceneIndex/
+**/index/
+
+############################
+# Large Documents / Datasets
+############################
+*.pdf
+*.zip
+*.csv
+
+############################
+# IntelliJ IDEA
+############################
+.idea/
 out/
 !**/src/main/**/out/
 !**/src/test/**/out/
 
-### Eclipse ###
+############################
+# Eclipse
+############################
 .apt_generated
 .classpath
 .factorypath
 .project
-.settings
+.settings/
 .springBeans
 .sts4-cache
 bin/
 !**/src/main/**/bin/
 !**/src/test/**/bin/
 
-### NetBeans ###
+############################
+# NetBeans
+############################
 /nbproject/private/
 /nbbuild/
 /dist/
 /nbdist/
 /.nb-gradle/
 
-### VS Code ###
+############################
+# VS Code
+############################
 .vscode/
 
-### Mac OS ###
+############################
+# OS files
+############################
 .DS_Store
+Thumbs.db
